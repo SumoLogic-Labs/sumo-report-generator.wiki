@@ -1,4 +1,4 @@
-# SumoLogic Report Generator
+# Sumo Report Generator
 This tool allows a user to execute multiple searches, and compile the data in a single report. Currently, the only format is Excel (.xlsx). Each tab in Excel would correspond to a search executed in Sumo Logic.
 
 ##Usage
