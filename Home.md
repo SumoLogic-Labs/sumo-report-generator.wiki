@@ -106,7 +106,7 @@ OMUS does not formatting at the moment.  However, there may be situations where 
   ]
 }
 ```
-The template can add columns, formulas, conditional formatting or change the column/row width and it will be respected when the workbook is generated.  This can save you time by eliminating your need to format the excel workbook.  Note that added columns are not touched, so formulas will not be replicated down to the number of rows contained in a sheet.  In order to ensure the data from your search is correctly populated, you must ensure the column names in your template correspond to the column names in your searches.  If you forget a column in the template and it exists in your search, it will be ommitted.  
+The template can add columns, formulas, conditional formatting or change the column/row width and it will be respected when the workbook is generated.  This can save you time by eliminating your need to format the excel workbook.  Note that added columns are not touched, so formulas will not be replicated down to the number of rows contained in a sheet.  In order to ensure the data from your search is correctly populated, you must ensure the column names in your template correspond to the column names in your searches.  If you forget a column in the template and it exists in your search, it will be omitted.  
 
 ##Limitations
 
