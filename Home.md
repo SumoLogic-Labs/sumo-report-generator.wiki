@@ -98,8 +98,8 @@ OMUS does not formatting at the moment.  However, there may be situations where 
       "sheetName" : "errors",
       "searchJob" : {
         "query": "error | count",
-        "from": "2015-09-20T00:00:00",
-        "to": "2015-09-20T23:59:59",
+        "from": "${from_date}",
+        "to": "${to_date}",
         "timezone": "PST"
       }
     }
