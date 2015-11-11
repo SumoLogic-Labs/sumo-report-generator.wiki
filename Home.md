@@ -64,8 +64,8 @@ If you have a template JSON file that you wish to reuse that contains 10 queries
       "sheetName" : "errors",
       "searchJob" : {
         "query": "error | count",
-        "from": "2015-09-20T00:00:00",
-        "to": "2015-09-20T23:59:59",
+        "from": "${from_date}",
+        "to": "${to_date}",
         "timezone": "PST"
       }
     }
