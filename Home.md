@@ -73,7 +73,7 @@ If you have a template JSON file that you wish to reuse that contains 10 queries
 }
 ```
 ###Workbook Templates
-OMUS does not formatting at the moment.  However, there may be situations where you run the same set of SearchJobs and possibly add columns with formulas, and change the spacing of columns, or add conditional formatting.  OMUS supports using pre defined workbook templates by simply adding the path to the template into your JSON configuration.
+OMUS does not do any formatting at the moment.  However, there may be situations where you run the same set of SearchJobs and possibly add columns with formulas, and change the spacing of columns, or add conditional formatting.  OMUS supports using pre defined workbook templates by simply adding the path to the template into your JSON configuration.
 ```json
 {
   "username" : "<username/accessid>",
