@@ -106,7 +106,21 @@ OMUS does not do any formatting at the moment.  However, there may be situations
   ]
 }
 ```
-The template can add columns, formulas, conditional formatting or change the column/row width and it will be respected when the workbook is generated.  This can save you time by eliminating your need to format the excel workbook.  Note that added columns are not touched, so formulas will not be replicated down to the number of rows contained in a sheet.  In order to ensure the data from your search is correctly populated, you must ensure the column names in your template correspond to the column names in your searches.  If you forget a column in the template and it exists in your search, it will be omitted.  
+The template can add columns, formulas, conditional formatting or change the column/row width and it will be respected when the workbook is generated.  This can save you time by eliminating your need to format the excel workbook.  Note that added columns are not touched, so formulas will not be replicated down to the number of rows contained in a sheet.  In order to ensure the data from your search is correctly populated, you must ensure the column names in your template correspond to the column names in your searches.  If you forget a column in the template and it exists in your search, it will be omitted.
+
+##FAQ
+
+> Why does my date show in milliseconds format?
+
+You likely did a timeslice and forgot to use a formatDate() operator to properly format the timeslice.  If you do this, then the date will be output to Excel in the correct format. For example:
+
+```formatDate(fromMillis(_timeslice),\"MM/dd/yyyy\") as date```
+
+> Why do my numeric cells show as string?
+
+This likely means that Sumo Logic is returning the data as String and not a numeric value.  Try casting your value back to a number.  As long as the field returned from Sumo is a numeric value, then your excel formatting will show correctly. For example, maybe you used the format() operator to round a numeric value.  The format operator returns a String.  So you have to cast it back to a number.
+
+```format(\"%.2f\", size_mb/1024) as size_gb | number(size_gb)``` 
 
 ##Limitations
 
