@@ -40,7 +40,7 @@ Your username/password can be using your SumoLogic credentials, or an accessId/a
 
 ##Advanced Features
 ###Property Replacement
-If you have a template JSON file that you wish to reuse that contains 10 queries.  Updating certain things for every query can be tedious.  Enter propertyReplacements.  This feature allows you to define a set of key/value pairs.  You can then reference the key in any SearchJob you define.  OMUS will replace that key with the value before executing the Search Job.  This means if you have a template with 10 queries, instead of replacing the from/to date (for example) 20 times, you just do it 2x.  Here is the same example above, using property replacements for the from/to date.
+If you have a template JSON file that you wish to reuse that contains 10 queries.  Updating certain things for every query can be tedious.  Enter propertyReplacements.  This feature allows you to define a set of key/value pairs.  You can then reference the key in any SearchJob you define.  The sumo-report-generator will replace that key with the value before executing the Search Job.  This means if you have a template with 10 queries, instead of replacing the from/to date (for example) 20 times, you just do it 2x.  Here is the same example above, using property replacements for the from/to date.
 ```json
 {
   "username" : "<username/accessid>",
@@ -73,7 +73,7 @@ If you have a template JSON file that you wish to reuse that contains 10 queries
 }
 ```
 ###Workbook Templates
-OMUS does not do any formatting at the moment.  However, there may be situations where you run the same set of SearchJobs and possibly add columns with formulas, and change the spacing of columns, or add conditional formatting.  OMUS supports using pre defined workbook templates by simply adding the path to the template into your JSON configuration.
+The sumo-report-generator does not do any formatting at the moment.  However, there may be situations where you run the same set of SearchJobs and possibly add columns with formulas, and change the spacing of columns, or add conditional formatting.  The sumo-report-generator supports using pre defined workbook templates by simply adding the path to the template into your JSON configuration.
 ```json
 {
   "username" : "<username/accessid>",
