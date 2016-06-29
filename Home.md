@@ -19,8 +19,8 @@ usage: SumoLogic Report Generator
 To generate a report, simply configure  JSON configuration file that defines the report.  Here is a basic example:
 ```json
 {
-  "username" : "<username/accessid>",
-  "password" : "<password/accesskey>",
+  "username" : "<accessid>",
+  "password" : "<accesskey>",
   "url" : "https://api.sumologic.com/api/v1",
   "destinationFile" : "/some/path/workbook.xlsx",
   "reportSheets" : [
@@ -36,15 +36,15 @@ To generate a report, simply configure  JSON configuration file that defines the
   ]
 }
 ```
-Your username/password can be using your SumoLogic credentials, or an accessId/accessKey.  The URL you choose should be the URL based on your deployment.  You can define any number of report sheets, each reportSheet represents a sheet in the final Excel Workbook.  The sheetName will be the name of the sheet.  Note that standard limitations of naming sheets in Excel apply. The searchJob is the Sumo search you want to execute and populate in the sheet.  Make sure you properly escape your query as you would with any SumoLogic API call.
+Your username/password must be a Sumo Logic accessId/accessKey.  The URL you choose should be the URL based on your deployment.  You can define any number of report sheets, each reportSheet represents a sheet in the final Excel Workbook.  The sheetName will be the name of the sheet.  Note that standard limitations of naming sheets in Excel apply. The searchJob is the Sumo search you want to execute and populate in the sheet.  Make sure you properly escape your query as you would with any SumoLogic API call.
 
 ##Advanced Features
 ###Property Replacement
 If you have a template JSON file that you wish to reuse that contains 10 queries.  Updating certain things for every query can be tedious.  Enter propertyReplacements.  This feature allows you to define a set of key/value pairs.  You can then reference the key in any SearchJob you define.  The sumo-report-generator will replace that key with the value before executing the Search Job.  This means if you have a template with 10 queries, instead of replacing the from/to date (for example) 20 times, you just do it 2x.  Here is the same example above, using property replacements for the from/to date.
 ```json
 {
-  "username" : "<username/accessid>",
-  "password" : "<password/accesskey>",
+  "username" : "<accessid>",
+  "password" : "<accesskey>",
   "url" : "https://api.sumologic.com/api/v1",
   "destinationFile" : "/some/path/workbook.xlsx",
   "propertyReplacementConfig" : {
@@ -76,8 +76,8 @@ If you have a template JSON file that you wish to reuse that contains 10 queries
 The sumo-report-generator does not do any formatting at the moment.  However, there may be situations where you run the same set of SearchJobs and possibly add columns with formulas, and change the spacing of columns, or add conditional formatting.  The sumo-report-generator supports using pre defined workbook templates by simply adding the path to the template into your JSON configuration.
 ```json
 {
-  "username" : "<username/accessid>",
-  "password" : "<password/accesskey>",
+  "username" : "<accessid>",
+  "password" : "<accesskey>",
   "url" : "https://api.sumologic.com/api/v1",
   "destinationFile" : "/some/path/workbook.xlsx",
   "templateFile" : "/some/path/workbook_template.xlsx",
@@ -113,8 +113,8 @@ If you want to use multiple JSON files (perhaps you have multiple deployments/ac
 
 ```json
 {
-  "username" : "<username1/accessid1>",
-  "password" : "<password1/accesskey1>",
+  "username" : "<accessid1>",
+  "password" : "<accesskey1>",
   "url" : "https://api.sumologic.com/api/v1",
   "destinationFile" : "/some/path/workbook.xlsx",
   "templateFile" : "/some/path/workbook_template.xlsx",
@@ -148,8 +148,8 @@ Here is the second JSON config.  Notice the appendToDestination property is set 
 
 ```json
 {
-  "username" : "<username2/accessid2>",
-  "password" : "<password2/accesskey2>",
+  "username" : "<accessid2>",
+  "password" : "<accesskey2>",
   "url" : "https://api.sumologic.com/api/v1",
   "destinationFile" : "/some/path/workbook.xlsx",
   "appendToDestination" : "true",
